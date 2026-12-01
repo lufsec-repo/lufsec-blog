@@ -6,6 +6,8 @@ author: "Luciano Ferrari"
 description: "Zenity's Avishai Efrat found thousands of AI agents exposed on the open internet. How attackers find and map them, and what defenders should do first."
 tags: ["AI Security", "AI Agents", "Recon", "OSINT", "Podcast", "Inside Cyber Minds"]
 tagSlugs: ["ai-security", "ai-agents", "recon", "osint", "podcast", "inside-cyber-minds"]
+image: "/content/images/2026/12/avishai-efrat-thumbnail.webp"
+imageAlt: "AI Agents Exposed: Avishai Efrat on Inside Cyber Minds"
 ---
 
 Companies are shipping AI agents faster than they can secure them. Copilots, custom agents and AI backends are getting wired into real data and real permissions, and a lot of them are reachable from the open internet without their owners realizing it.
